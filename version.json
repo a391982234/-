@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "buildTime": "2026-05-22T00:00:00Z",
+  "changelog": [
+    "修复白屏问题（资源路径改为相对路径）",
+    "去掉日历格中文字省略号截断",
+    "去掉Trae Solo弹窗",
+    "新增自动更新检测功能",
+    "清除默认测试数据"
+  ],
+  "apkUrl": "https://github.com/a391982234/cjrj/releases/latest/download/cjrj-release.apk"
+}
